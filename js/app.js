@@ -1,3 +1,13 @@
+// Configuración Firebase
+//const firebaseConfig = {
+ // apiKey: "AIzaSyAVnMZ-k-3k3F-XCQi9oj9z2VEo2zIWhpw",
+  //authDomain: "ad-2025-99da3.firebaseapp.com",
+  //projectId: "ad-2025-99da3",
+  //storageBucket: "ad-2025-99da3.firebasestorage.app",
+  //messagingSenderId: "981827668438",
+  //appId: "1:981827668438:web:8235bb0eb267ec37ecbc77",
+//};
+
 const firebaseConfig = {
   apiKey: "AIzaSyDb_X8_AZZ9a_RAV52D3U3kyygjPc1JVm8",
   authDomain: "ad-2025-8ae02.firebaseapp.com",

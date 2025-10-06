@@ -15,3 +15,8 @@
     background-color: #E0F7FA;
     border-color: #007BFF;
 }
+
+.nav-tabs .nav-link.active{
+    background-color: #0D6EFD !important;
+    color: white !important;
+}
